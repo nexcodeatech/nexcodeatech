@@ -1,0 +1,8 @@
+{
+  "otaVersion": "2.0.0",
+  "minNativeVersion": "2.0.0",
+  "bundleFile": "ota-bundle.json.gz",
+  "sha256": "7f6b1e5e8ad7e3f55f3ecf85df9fdf934fa12598ab37ad5f4a924dabf7a2b745",
+  "releaseNotes": "OmniBridge Studio v2.0.0 — Encrypted core, OS permission audit, Developer Mode Live Sync & Light SEO Portal",
+  "publishedAt": "2026-12-04T16:04:28.738Z"
+}
